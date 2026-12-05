@@ -17,6 +17,23 @@
   <h1 class="title">TETRIS</h1>
   <div class="wrapper">
     <div class="game-container">
+      <aside class="controls-panel">
+        <div class="panel-section controls">
+          <span class="label">CONTROLS</span>
+          <ul>
+            <li><kbd>←</kbd><kbd>→</kbd> mover</li>
+            <li><kbd>↑</kbd> rotar</li>
+            <li><kbd>↓</kbd> bajar</li>
+            <li><kbd>Space</kbd> caída</li>
+            <li><kbd>C</kbd>/<kbd>Shift</kbd> reservar</li>
+            <li><kbd>Enter</kbd> power-up</li>
+            <li><kbd>E</kbd> habilidad (barra llena)</li>
+            <li><kbd>P</kbd> pausa</li>
+            <li><kbd>M</kbd> silenciar</li>
+          </ul>
+        </div>
+      </aside>
+
       <div class="board-wrap">
         <canvas id="board" width="300" height="600"></canvas>
         <div id="overlay" class="overlay hidden">
@@ -86,20 +103,6 @@
           <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo claro">☀ Claro</button>
         </div>
 
-        <div class="panel-section controls">
-          <span class="label">CONTROLS</span>
-          <ul>
-            <li><kbd>←</kbd><kbd>→</kbd> mover</li>
-            <li><kbd>↑</kbd> rotar</li>
-            <li><kbd>↓</kbd> bajar</li>
-            <li><kbd>Space</kbd> caída</li>
-            <li><kbd>C</kbd>/<kbd>Shift</kbd> reservar</li>
-            <li><kbd>Enter</kbd> power-up</li>
-            <li><kbd>E</kbd> habilidad (barra llena)</li>
-            <li><kbd>P</kbd> pausa</li>
-            <li><kbd>M</kbd> silenciar</li>
-          </ul>
-        </div>
       </aside>
     </div>
 

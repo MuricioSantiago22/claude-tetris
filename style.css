@@ -108,8 +108,10 @@ body {
   padding-top: 4px;
 }
 
-.panel-section.controls {
-  grid-column: 1 / -1;
+.controls-panel {
+  width: 150px;
+  padding-top: 4px;
+  flex-shrink: 0;
 }
 
 .panel-section {
