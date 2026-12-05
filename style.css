@@ -109,7 +109,13 @@ body {
 }
 
 .panel-section.controls {
-  grid-column: 1 / -1;
+  width: 150px;
+  flex-shrink: 0;
+  padding-top: 4px;
+}
+
+.controls li {
+  white-space: nowrap;
 }
 
 .panel-section {
